@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   id="svg4776"
+   sodipodi:docname="mail.svg"
+   viewBox="0 0 300 300"
+   version="1.1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   width="100%"
+   height="100%"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs16" />
+  <sodipodi:namedview
+     id="base"
+     bordercolor="#666666"
+     inkscape:pageshadow="2"
+     inkscape:window-y="0"
+     pagecolor="#ffffff"
+     inkscape:window-height="1080"
+     inkscape:window-maximized="1"
+     inkscape:zoom="2.8"
+     inkscape:window-x="0"
+     showgrid="false"
+     borderopacity="1.0"
+     inkscape:current-layer="layer1"
+     inkscape:cx="115.53571"
+     inkscape:cy="141.96429"
+     inkscape:window-width="2048"
+     inkscape:pageopacity="0.0"
+     inkscape:document-units="px"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <g
+     id="layer1"
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     transform="translate(-231.54,-375.82)">
+    <path
+       id="path3794"
+       style="color:#000000;fill:#000000"
+       d="M 381.54 382.37078 A 143.45773 143.45013 0 0 0 238.08297 525.82 A 143.45773 143.45013 0 0 0 381.54 669.26922 A 143.45773 143.45013 0 0 0 524.99703 525.82 A 143.45773 143.45013 0 0 0 381.54 382.37078 z M 301.01461 462.30242 L 462.06734 462.30242 C 465.99816 462.30213 469.21969 465.516 469.21969 469.44891 L 469.21969 582.18133 C 469.22162 586.11551 466.00331 589.34378 462.06734 589.34344 L 301.01461 589.34344 C 297.07865 589.34378 293.86082 586.11516 293.86227 582.18133 L 293.86227 469.44891 C 293.86178 465.5159 297.08379 462.30213 301.01461 462.30242 z M 320.08102 479.42937 L 381.52633 533.1032 L 442.95797 479.42937 L 320.08102 479.42937 z M 454.91305 487.97625 L 409.98922 527.2243 L 454.91305 567.27117 L 454.91305 487.97625 z M 308.16891 488.02117 L 308.16891 567.65984 L 353.28023 527.44109 L 308.16891 488.02117 z M 399.1357 536.70477 L 386.21773 547.99773 C 383.53165 550.34239 379.4914 550.34254 376.80562 547.99773 L 364.13961 536.92937 L 321.64742 574.81219 L 441.87594 574.81219 L 399.1357 536.70477 z " />
+    <g
+       id="layer1-7"
+       inkscape:label="Calque 1"
+       transform="matrix(3.8189326,0,0,3.8189326,-1398.1391,-1597.4564)"
+       style="opacity:1;mix-blend-mode:normal;fill:#ffffff;fill-opacity:1;stroke-width:1.00002;stroke-dasharray:none">
+      <g
+         id="g6564"
+         inkscape:export-ydpi="90"
+         inkscape:export-xdpi="90"
+         inkscape:export-filename="C:\Users\lguyot\Desktop\icon-email.png"
+         transform="translate(-560.19,271.89)"
+         style="fill:#ffffff;fill-opacity:1;stroke-width:1.00002;stroke-dasharray:none" />
+    </g>
+  </g>
+  <metadata
+     id="metadata14">
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <cc:license
+           rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
+        <dc:publisher>
+          <cc:Agent
+             rdf:about="http://openclipart.org/">
+            <dc:title>Rygle</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:date>2015-03-29</dc:date>
+        <dc:description />
+        <dc:source />
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Rygle</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>icon</rdf:li>
+            <rdf:li>mail</rdf:li>
+            <rdf:li>snail</rdf:li>
+            <rdf:li>communication</rdf:li>
+            <rdf:li>communicate</rdf:li>
+            <rdf:li>address</rdf:li>
+            <rdf:li>envelope</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+        <dc:rights>
+          <cc:Agent>
+            <dc:title>Public Domain</dc:title>
+          </cc:Agent>
+        </dc:rights>
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/publicdomain/zero/1.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

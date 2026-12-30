@@ -80,6 +80,7 @@ Check [example site](exampleSite/hugo.toml) for more info.
 - Gplus    
 - Instagram
 - Linkedin 
+- Mail
 - Pinterest
 - Soundcloud
 - Twitter        
