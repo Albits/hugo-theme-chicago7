@@ -24,6 +24,9 @@ body>header {
     }
 
     nav {
+      ul {
+        flex-wrap: wrap;
+      }
       li {
         padding: 0 0.65rem;
 
